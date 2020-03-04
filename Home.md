@@ -1,2 +1,2 @@
 # Welcome to the SISPO wiki!
-Currently, there are only setup instructions including links to other required software packages to run SISPO0 in this wiki.
+All relevant info can be found in the [![Documentation Status](https://readthedocs.org/projects/sispo/badge/?version=latest)](https://sispo.readthedocs.io/en/latest/?badge=latest)
